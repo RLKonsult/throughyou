@@ -79,9 +79,9 @@
 .col.in .ticks li::before{transform:rotate(-45deg) scale(1)}
 .ticks li{opacity:.25;transition:opacity .5s}
 .col.in .ticks li{opacity:1}
-.col-photo img{transform:rotate(-5deg) translateY(-14px) scale(1.04);box-shadow:0 30px 40px -20px rgba(0,0,0,.6);transition:transform 1.2s cubic-bezier(.2,.8,.2,1) .3s,box-shadow 1.2s .3s}
-.col-photo.in img{transform:rotate(-1.5deg);box-shadow:0 10px 20px -12px rgba(0,0,0,.5)}
-.col-photo:hover img{transform:rotate(0) scale(1.02)}
+.col-photo img{transform:scale(1.12);opacity:0;transition:transform 1.4s cubic-bezier(.2,.8,.2,1) .3s,opacity .8s .3s}
+.col-photo.in img{transform:none;opacity:1}
+.col-photo:hover img{transform:scale(1.03)}
 
 /* ---------- 4 · trusted by: a spotlight walks across the client names ---------- */
 .scope p span{transition:color .5s,text-shadow .5s}
