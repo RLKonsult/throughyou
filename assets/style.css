@@ -150,8 +150,8 @@ h3{font-weight:800;font-size:1.2rem;line-height:1.25}
 .ticks{list-style:none;padding:0;margin:0;display:grid;gap:12px}
 .ticks li{padding-left:30px;position:relative;font-size:1.05rem}
 .ticks li::before{content:"";position:absolute;left:0;top:7px;width:16px;height:9px;border-left:3px solid var(--or);border-bottom:3px solid var(--or);transform:rotate(-45deg)}
-.col-photo{margin:0}
-.col-photo img{width:100%;height:100%;object-fit:cover;border-radius:var(--r)}
+.col-photo{margin:0;align-self:center}
+.col-photo img{width:100%;height:auto;aspect-ratio:1200/528;object-fit:contain;border-radius:var(--r)}
 .rhythm{margin-top:60px}
 .rhythm h3{font-size:.85rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);text-align:center;margin-bottom:34px}
 .rhythm ol{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,1fr);position:relative;counter-reset:r}
@@ -278,7 +278,7 @@ h3{font-weight:800;font-size:1.2rem;line-height:1.25}
   .scopes{grid-template-columns:1fr 1fr}
   .links{display:none}.nav-cta{display:none}.burger{display:block}
   .cards4{grid-template-columns:1fr 1fr}
-  .cols2{grid-template-columns:1fr 1fr}.col-photo{grid-column:1/-1;max-height:320px}
+  .cols2{grid-template-columns:1fr 1fr}.col-photo{grid-column:1/-1}
   .founders{grid-template-columns:1fr}
 }
 @media (max-width:760px){
