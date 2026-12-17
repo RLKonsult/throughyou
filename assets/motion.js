@@ -53,7 +53,7 @@
     var shine = function (m) { if (m.classList.contains('shine')) return; m.classList.add('shine'); setTimeout(function () { m.classList.remove('shine'); }, 3900); };
     var brandM = $('.brand .metal'), footM = $('.foot-logo .metal');
     setTimeout(function () { shine(brandM); }, 900);
-    setInterval(function () { if (!document.hidden) shine(brandM); }, 14000);
+    if (innerWidth > 760) setInterval(function () { if (!document.hidden) shine(brandM); }, 14000);
     [brandM, footM].forEach(function (m) { m.parentNode.addEventListener('mouseenter', function () { shine(m); }); });
     see([footM], shine, { threshold: 1 });
   }

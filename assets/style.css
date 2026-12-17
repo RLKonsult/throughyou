@@ -310,4 +310,4 @@ h3{font-weight:800;font-size:1.2rem;line-height:1.25}
   .foot nav{justify-content:center}
 }
 
-@media (max-width:760px){.nav-in{height:88px}.brand img{height:74px}html{scroll-padding-top:96px}}
+@media (max-width:760px){.nav-in{height:74px}.brand img{height:62px}html{scroll-padding-top:82px}.hq summary{font-size:.95rem}}

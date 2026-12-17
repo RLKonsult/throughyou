@@ -95,7 +95,7 @@
   var face = 'assets/img/khaled-rasha.jpg';
   var launch = document.createElement('button');
   launch.className = 'tg-launch'; launch.type = 'button'; launch.setAttribute('aria-label', 'Open the chat');
-  launch.innerHTML = '<img src="' + face + '" alt=""><span class="dot"></span>Ask us';
+  launch.innerHTML = '<img src="' + face + '" alt=""><span class="dot"></span><span class="tg-lbl">Ask us</span>';
   var box = document.createElement('section');
   box.className = 'tg'; box.hidden = true; box.setAttribute('role', 'dialog'); box.setAttribute('aria-label', 'Chat with Through.You');
   box.innerHTML = '<header class="tg-top"><img src="' + face + '" alt=""><div><b>Through.You guide</b><small>Khaled &amp; Rasha reply in person within 2 working days</small></div><button class="tg-x" type="button" aria-label="Close the chat">×</button></header>' +
@@ -129,7 +129,7 @@
     }, wait);
   }
   function pick(k) {
-    if (k === 'whatsapp') { window.open(wa + encodeURIComponent('Hello Khaled and Rasha, I found you on your website.' + (lastQ ? ' My question: ' + lastQ : '')), '_blank', 'noopener'); return; }
+    if (k === 'whatsapp') { var l = document.createElement('a'); l.href = wa + encodeURIComponent('Hello Khaled and Rasha, I found you on your website.' + (lastQ ? ' My question: ' + lastQ : '')); l.target = '_blank'; l.rel = 'noopener'; document.body.appendChild(l); l.click(); l.remove(); return; }
     if (k === 'email') { location.href = 'mailto:' + C.email + '?subject=' + encodeURIComponent('Question from the website') + (lastQ ? '&body=' + encodeURIComponent(lastQ) : ''); return; }
     if (k === 'form' || k === 'pass') {
       var ta = document.querySelector('textarea[name=desk]'); if (ta && lastQ && ta.value.indexOf(lastQ) < 0) ta.value = (ta.value ? ta.value + '\n\n' : '') + lastQ;
@@ -172,7 +172,7 @@
         if (!box.hidden) return;
         var h = document.createElement('div'); h.className = 'tg-hint'; h.innerHTML = 'Not sure where to start? Ask me, I\'ll point you to the right folder.<button type="button" aria-label="Dismiss">×</button>';
         h.onclick = function (e) { if (e.target.tagName === 'BUTTON') { h.remove(); store.set('ty-hint', '1'); } else open(); };
-        document.body.appendChild(h); setTimeout(function () { if (h.isConnected) h.remove(); }, 9000);
+        document.body.appendChild(h); store.set('ty-hint', '1'); setTimeout(function () { if (h.isConnected) h.remove(); }, innerWidth < 761 ? 6000 : 9000);
       }, 1200);
     }, { passive: true });
   }

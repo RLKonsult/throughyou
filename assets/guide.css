@@ -38,7 +38,10 @@
 .tg-foot{font-size:.75rem;color:var(--muted);text-align:center;padding:0 12px 10px;background:#fff}
 @media (max-width:760px){
   .tg{right:0;bottom:0;width:100vw;max-width:100vw;height:100dvh;border-radius:0}
-  .tg-launch{right:14px;bottom:14px;padding-right:14px}
-  .tg-hint{right:14px;bottom:76px}
+  .tg-launch{right:12px;bottom:12px;padding:4px;gap:0}
+  .tg-launch .tg-lbl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .tg-launch img{width:50px;height:50px}
+  .tg-launch .dot{left:42px;top:4px}
+  .tg-hint{right:12px;bottom:74px;max-width:210px;font-size:.88rem}
 }
 @media (prefers-reduced-motion:reduce){.tg,.tg-m,.tg-hint{animation:none}.tg-typing i{animation:none;opacity:.7}}
